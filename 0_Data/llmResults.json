@@ -4,22 +4,22 @@
     "pkgName": "com.loc8.spm",
     "analysis": {
       "overallStatus": "PARTIAL_SUCCESS",
-      "overallElapsedTime": 35.75,
+      "overallElapsedTime": 32.1,
       "appProcessing": {
         "status": "SUCCESS",
         "errorDetails": null,
-        "elapsedTime": 16.15,
+        "elapsedTime": 16.14,
         "results": null
       },
       "xmlStrings": {
         "status": "SUCCESS",
         "errorDetails": null,
-        "elapsedTime": 4.17,
+        "elapsedTime": 4.55,
         "results": {
           "containsSecret": true,
           "secrets": [
             "AIzaSyDForKM_xnHIfZofezKRjCWlBwRBE6CDFo",
-            "1:842862929327:android:7154a8ea429fb69fd6fb5a",
+            "842862929327-kp9ancbaavhvnp43doa5cne7c6egcd4g.apps.googleusercontent.com",
             "AIzaSyDForKM_xnHIfZofezKRjCWlBwRBE6CDFo",
             "app-spm-global.appspot.com",
             "842862929327"
@@ -29,7 +29,7 @@
       "codeStrings": {
         "status": "SUCCESS",
         "errorDetails": null,
-        "elapsedTime": 3.01,
+        "elapsedTime": 0.74,
         "results": {
           "containsSecret": false,
           "secrets": []
@@ -38,15 +38,15 @@
       "xmlStringsClassification": {
         "status": "SUCCESS",
         "errorDetails": null,
-        "elapsedTime": 12.42,
+        "elapsedTime": 10.67,
         "results": [
           {
             "value": "AIzaSyDForKM_xnHIfZofezKRjCWlBwRBE6CDFo",
             "type": "GOOGLE_API_KEY"
           },
           {
-            "value": "1:842862929327:android:7154a8ea429fb69fd6fb5a",
-            "type": "GOOGLE_APP_ID"
+            "value": "842862929327-kp9ancbaavhvnp43doa5cne7c6egcd4g.apps.googleusercontent.com",
+            "type": "GOOGLE_OAUTH_CLIENT_ID"
           },
           {
             "value": "AIzaSyDForKM_xnHIfZofezKRjCWlBwRBE6CDFo",
@@ -54,7 +54,7 @@
           },
           {
             "value": "app-spm-global.appspot.com",
-            "type": "CLOUD_STORAGE_BUCKET"
+            "type": "GOOGLE_CLOUD_STORAGE_BUCKET"
           },
           {
             "value": "842862929327",

@@ -1,14 +1,12 @@
 from   collections  import defaultdict
 from   dotenv       import load_dotenv
 import subprocess
-import datetime
 import requests
 import shutil
 import time
 import json
 import os
 import re
-import sys
 
 # App Class
 class App:
