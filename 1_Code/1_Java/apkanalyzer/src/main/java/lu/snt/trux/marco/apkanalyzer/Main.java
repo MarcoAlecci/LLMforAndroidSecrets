@@ -206,7 +206,7 @@ public class Main {
         }
     }
 
-    // Helper Method:  to sanitize and filter strings
+    // Helper Method: to sanitize and filter strings
     public static String sanitizeString(String s) {
         if (s == null) return null;
 

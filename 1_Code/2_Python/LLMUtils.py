@@ -39,7 +39,6 @@ class OllamaInterface:
     def createConversationWithOutputSchema(self, schemaModel: BaseModel):
         return OllamaConversationWithOutputSchema(self.client, self.model, schemaModel)
 
-
 # Class to handle a conversation with the Ollama API
 class OllamaConversation:
     def __init__(self, client, model):
@@ -241,7 +240,7 @@ def validateJsonAgainstSchema(jsonObj, expectedSchema):
 # Utility function to send a prompt to an LLM and retry if the output format is incorrect
 def sendPromptAndRetry(prompt, llmInterface, retryPrompt, expectedSchema, expectedSchemaClass, maxRetries=2):
 
-    # Old Way: Without prompt splitting
+    # Too Long Prompt
     if len(prompt) > llmInterface.contextWindow:
         raise PromptTooLongException("PROMPT_TOO_LONG")
 
@@ -314,8 +313,6 @@ def sendPromptAndRetry(prompt, llmInterface, retryPrompt, expectedSchema, expect
                 print("--- ❌ Invalid Format After Retry...")
                 raise InvalidFormatAfterMaxRetriesException("INVALID_FORMAT_AFTER_MAX_RETRIES")
             
-
-
 # Split prompt into fixed-size chunks with START/END markers
 def splitPrompt(prompt, maxLength):
 
@@ -337,7 +334,6 @@ def splitPrompt(prompt, maxLength):
         chunks.append(chunk)
 
     return chunks
-
 
 ### Prompt Splitting###
 PROMPT_SPLITTER_START = """
