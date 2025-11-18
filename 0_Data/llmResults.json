@@ -1,64 +1,64 @@
 [
   {
-    "appId": "9ED3FC2C82733D1C6DBD59F8D9376092CF3447B207B4E6D678DA03A396D9B9D8",
-    "pkgName": "com.loc8.spm",
+    "appId": "D49AD669BED46A7B93740CCE90B81D61D97B05796CB58FC8A849C0C6F4B7F3CB",
+    "pkgName": "com.chargeit",
     "analysis": {
       "overallStatus": "SUCCESS",
-      "overallElapsedTime": 30.61,
+      "overallElapsedTime": 37.75,
       "appProcessing": {
         "status": "SUCCESS",
         "errorDetails": null,
-        "elapsedTime": 15.41,
+        "elapsedTime": 19.24,
         "results": null
       },
       "xmlStrings": {
         "status": "SUCCESS",
         "errorDetails": null,
-        "elapsedTime": 4.63,
+        "elapsedTime": 6.39,
         "results": {
           "containsSecret": true,
           "secrets": [
-            "AIzaSyDForKM_xnHIfZofezKRjCWlBwRBE6CDFo",
-            "842862929327-kp9ancbaavhvnp43doa5cne7c6egcd4g.apps.googleusercontent.com",
-            "AIzaSyDForKM_xnHIfZofezKRjCWlBwRBE6CDFo",
-            "app-spm-global.appspot.com",
-            "842862929327"
+            "AIzaSyAsCUSoSRJ32P_bq52D9334ZOfdO8xQGvM",
+            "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",
+            "pk_b2rDS6Fh22JP9lxdusiN2wO2XsFO08SnaTQhdTdSEhjcGUNV",
+            "sk_LOKOHP0-y3RjtYddHfI9rThz1g1dSMvYB1RHO3r-D8pB0RKRXnN4PkhcjKVVIG90",
+            "pk_live_51MbvTRB8NOti4nZBpqBfXjCAYUv5svvFeH55pqnYQOdrKklYk5vlJGfUvwPxpjUQ9eLhVKG8UL6ZyftQWsPtlYKo00yhiWe1yM"
           ]
         }
       },
       "codeStrings": {
         "status": "SUCCESS",
         "errorDetails": null,
-        "elapsedTime": 0.8,
+        "elapsedTime": 0.86,
         "results": {
-          "containsSecret": false,
+          "containsSecret": true,
           "secrets": []
         }
       },
       "xmlStringsClassification": {
         "status": "SUCCESS",
         "errorDetails": null,
-        "elapsedTime": 9.77,
+        "elapsedTime": 11.26,
         "results": [
           {
-            "value": "AIzaSyDForKM_xnHIfZofezKRjCWlBwRBE6CDFo",
+            "value": "AIzaSyAsCUSoSRJ32P_bq52D9334ZOfdO8xQGvM",
             "type": "GOOGLE_API_KEY"
           },
           {
-            "value": "842862929327-kp9ancbaavhvnp43doa5cne7c6egcd4g.apps.googleusercontent.com",
-            "type": "GOOGLE_OAUTH_CLIENT_ID"
+            "value": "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",
+            "type": "OPENAI_API_KEY"
           },
           {
-            "value": "AIzaSyDForKM_xnHIfZofezKRjCWlBwRBE6CDFo",
-            "type": "GOOGLE_API_KEY"
+            "value": "pk_b2rDS6Fh22JP9lxdusiN2wO2XsFO08SnaTQhdTdSEhjcGUNV",
+            "type": "REVOLUT_PUBLIC_KEY_SANDBOX"
           },
           {
-            "value": "app-spm-global.appspot.com",
-            "type": "CLOUD_STORAGE_BUCKET"
+            "value": "sk_LOKOHP0-y3RjtYddHfI9rThz1g1dSMvYB1RHO3r-D8pB0RKRXnN4PkhcjKVVIG90",
+            "type": "REVOLUT_SECRET_KEY_SANDBOX"
           },
           {
-            "value": "842862929327",
-            "type": "GCM_SENDER_ID"
+            "value": "pk_live_51MbvTRB8NOti4nZBpqBfXjCAYUv5svvFeH55pqnYQOdrKklYk5vlJGfUvwPxpjUQ9eLhVKG8UL6ZyftQWsPtlYKo00yhiWe1yM",
+            "type": "STRIPE_SECRET_KEY"
           }
         ]
       },
@@ -67,6 +67,254 @@
         "errorDetails": null,
         "elapsedTime": 0.0,
         "results": []
+      }
+    }
+  },
+  {
+    "appId": "9ED3FC2C82733D1C6DBD59F8D9376092CF3447B207B4E6D678DA03A396D9B9D8",
+    "pkgName": "com.loc8.spm",
+    "analysis": {
+      "overallStatus": "SUCCESS",
+      "overallElapsedTime": 27.169999999999998,
+      "appProcessing": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 16.01,
+        "results": null
+      },
+      "xmlStrings": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 5.56,
+        "results": {
+          "containsSecret": true,
+          "secrets": [
+            "AIzaSyDForKM_xnHIfZofezKRjCWlBwRBE6CDFo",
+            "842862929327-kp9ancbaavhvnp43doa5cne7c6egcd4g.apps.googleusercontent.com",
+            "AIzaSyDForKM_xnHIfZofezKRjCWlBwRBE6CDFo"
+          ]
+        }
+      },
+      "codeStrings": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 0.74,
+        "results": {
+          "containsSecret": false,
+          "secrets": []
+        }
+      },
+      "xmlStringsClassification": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 4.86,
+        "results": [
+          {
+            "value": "AIzaSyDForKM_xnHIfZofezKRjCWlBwRBE6CDFo",
+            "type": "GOOGLE_API_KEY"
+          },
+          {
+            "value": "842862929327-kp9ancbaavhvnp43doa5cne7c6egcd4g.apps.googleusercontent.com",
+            "type": "GOOGLE_CLIENT_ID"
+          },
+          {
+            "value": "AIzaSyDForKM_xnHIfZofezKRjCWlBwRBE6CDFo",
+            "type": "GOOGLE_API_KEY"
+          }
+        ]
+      },
+      "codeStringsClassification": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 0.0,
+        "results": []
+      }
+    }
+  },
+  {
+    "appId": "2C27C7B4F083A767305CCF858A6D9F81CC6E834731E2A59343D2FA5676A87E6C",
+    "pkgName": "com.isoftint.poribortonbloodbank",
+    "analysis": {
+      "overallStatus": "SUCCESS",
+      "overallElapsedTime": 13.58,
+      "appProcessing": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 10.49,
+        "results": null
+      },
+      "xmlStrings": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 1.3,
+        "results": {
+          "containsSecret": false,
+          "secrets": []
+        }
+      },
+      "codeStrings": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 0.78,
+        "results": {
+          "containsSecret": true,
+          "secrets": [
+            "MBAus86439"
+          ]
+        }
+      },
+      "xmlStringsClassification": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 0.0,
+        "results": []
+      },
+      "codeStringsClassification": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 1.01,
+        "results": [
+          {
+            "value": "MBAus86439",
+            "type": "DATABASE_PASSWORD"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "appId": "CED42E9F7455D8C28E25D80BF27B0012D17FD91B4FDF9FE4F27D271E58A40973",
+    "pkgName": "com.mindmeat.cigarista.android",
+    "analysis": {
+      "overallStatus": "SUCCESS",
+      "overallElapsedTime": 25.979999999999997,
+      "appProcessing": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 17.45,
+        "results": null
+      },
+      "xmlStrings": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 1.95,
+        "results": {
+          "containsSecret": true,
+          "secrets": [
+            "AIzaSyB8RBzx3swXfw-DsPVkP8nNs8XlKoLr6_0"
+          ]
+        }
+      },
+      "codeStrings": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 1.93,
+        "results": {
+          "containsSecret": true,
+          "secrets": [
+            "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"
+          ]
+        }
+      },
+      "xmlStringsClassification": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 1.68,
+        "results": [
+          {
+            "value": "AIzaSyB8RBzx3swXfw-DsPVkP8nNs8XlKoLr6_0",
+            "type": "GOOGLE_API_KEY"
+          }
+        ]
+      },
+      "codeStringsClassification": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 2.97,
+        "results": [
+          {
+            "value": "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",
+            "type": "ANTHROPIC_API_KEY"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "appId": "3E07F1232EE3A61FB2E29209EAB6D31D8E57157074BBEE01A15CD97FD89A78ED",
+    "pkgName": "com.whirlpool.fseinfo",
+    "analysis": {
+      "overallStatus": "SUCCESS",
+      "overallElapsedTime": 54.74,
+      "appProcessing": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 35.85,
+        "results": null
+      },
+      "xmlStrings": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 1.95,
+        "results": {
+          "containsSecret": true,
+          "secrets": [
+            "AIzaSyBZLzCcbLa2t7_jDD-tiAryp3TqAzqLgn8",
+            "501500740338-vjarah6vc17fmoknslr9pcbilql6fgs6.apps.googleusercontent.com",
+            "AIzaSyBZLzCcbLa2t7_jDD-tiAryp3TqAzqLgn8"
+          ]
+        }
+      },
+      "codeStrings": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 4.8,
+        "results": {
+          "containsSecret": true,
+          "secrets": [
+            "MyDifficultPassw",
+            "5e1bfb407ac04c73b34cd4b03d6067c3",
+            "621576051522@gcm.googleapis.com"
+          ]
+        }
+      },
+      "xmlStringsClassification": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 4.33,
+        "results": [
+          {
+            "value": "AIzaSyBZLzCcbLa2t7_jDD-tiAryp3TqAzqLgn8",
+            "type": "GOOGLE_API_KEY"
+          },
+          {
+            "value": "501500740338-vjarah6vc17fmoknslr9pcbilql6fgs6.apps.googleusercontent.com",
+            "type": "GOOGLE_API_OAUTH_CLIENT_ID"
+          },
+          {
+            "value": "AIzaSyBZLzCcbLa2t7_jDD-tiAryp3TqAzqLgn8",
+            "type": "GOOGLE_API_KEY"
+          }
+        ]
+      },
+      "codeStringsClassification": {
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 7.81,
+        "results": [
+          {
+            "value": "MyDifficultPassw",
+            "type": "PRIVATE_KEY"
+          },
+          {
+            "value": "5e1bfb407ac04c73b34cd4b03d6067c3",
+            "type": "NOT_SECRET"
+          },
+          {
+            "value": "621576051522@gcm.googleapis.com",
+            "type": "NOT_SECRET"
+          }
+        ]
       }
     }
   }

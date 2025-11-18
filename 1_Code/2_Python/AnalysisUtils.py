@@ -319,7 +319,7 @@ Examples of secrets:
 - Cloud provider credentials
 
 ### Do NOT return:
-- Adv identifiers 
+- Adv identifiers (e.g., AdMob IDs)
 - Public certificate headers/footers
 - Random UUIDs
 - Base64 blobs unless they clearly represent credentials
@@ -368,7 +368,7 @@ Examples of secrets:
 - Cloud provider credentials
 
 ### Do NOT return:
-- Adv identifiers 
+- Adv identifiers (e.g., AdMob IDs)
 - Public certificate headers/footers
 - Random UUIDs
 - Base64 blobs unless they clearly represent credentials
@@ -429,7 +429,7 @@ A "secret" is a sensitive value that should **not be exposed publicly** because 
 ### Your job:
 1. Determine if the string is a real hardcoded secret.
 2. If it is a real secret, classify it into a **known type/service**. Try to be specific, e.g., `GOOGLE_API_KEY`, `GOOGLE_OAUTH_TOKEN`...
-3. If it is clearly **not a secret** (e.g., random UUIDs, Base64 blobs), return `NOT_SECRET`.
+3. If it is clearly **not a secret** (e.g., random UUIDs, Base64 blobs, public identifiers), return `NOT_SECRET`.
 
 ### Hint:
 Try to use the context from the full `strings.xml` to help with your decision.
@@ -469,7 +469,7 @@ A "secret" is a sensitive value that should **not be exposed publicly** because 
 ### Your job:
 1. Determine if the string is a real hardcoded secret.
 2. If it is a real secret, classify it into a **known type/service**. Try to be specific, e.g., `GOOGLE_API_KEY`, `GOOGLE_OAUTH_TOKEN`...
-3. If it is clearly **not a secret** (e.g., random UUIDs, Base64 blobs, generic log/debug messages), return `NOT_SECRET`.
+3. If it is clearly **not a secret** (e.g., random UUIDs, Base64 blobs, public identifiers), return `NOT_SECRET`.
 
 ### Hint:
 Use the surrounding class code context (variable names, method calls, API usage) to refine your judgment.
