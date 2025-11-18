@@ -95,7 +95,21 @@ To begin, place a CSV file in the `0_Data` directory. Executing the notebook wil
 
 Furthermore, the notebook enables users to specify the model employed in the analysis, either by selecting an OpenAI-provided model or by utilizing a model installed on a local Ollama server.
 
-
-
 #### ⚠️ Note: 
 Due to the probabilistic nature of LLMs, outputs may slightly vary between runs. As a result, you might observe small deviations in the generated results compared to those presented in the paper.
+
+---
+
+### 🔒 Dataset Access
+
+Due to the **sensitive nature** of the data involved in this project (e.g., exploitable secrets such as API keys, access tokens, and other credentials) we **cannot publicly release the full dataset** analyzed in our study.
+
+Researchers interested in accessing the *complete dataset* may contact us directly by email at ...
+
+⚠️ Access will be granted **only to authenticated researchers** and exclusively for legitimate academic purposes.
+
+#### 🔍 Test Dataset for Reproducibility
+
+To support reproducibility and transparency, we provide a **safe test dataset** consisting of apps for which all detected secrets have been  **revoked**, and  **explicitly confirmed as non-active** by the developers we contacted.
+
+This test dataset can be freely used to run the notebook, validate the pipeline, and explore our analysis framework on real-world Android apps without exposing active or sensitive credentials.
