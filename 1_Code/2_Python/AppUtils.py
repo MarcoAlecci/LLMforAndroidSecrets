@@ -1,5 +1,6 @@
 from   collections  import defaultdict
 from   dotenv       import load_dotenv
+from   pathlib      import Path
 import subprocess
 import requests
 import shutil
@@ -149,9 +150,9 @@ class App:
 			jsonFileName = os.path.join(baseDir, "{}_strings.json".format(baseName))
 
 			# Define the path to the JAR file and the Android SDK path
-			jarPath     = os.getenv("STRING_EXTRACTOR_JAVA_PATH")
 			androidPath = os.getenv("ANDROID_PATH")
-				
+			jarPath     = (Path.cwd() / ".." / "1_Java" / "apkanalyzer" / "target" / "apkanalyzer-1.0-jar-with-dependencies.jar").resolve()
+
 			# Command to run the JAR file with the specified parameters
 			# command = ["java", "-jar", jarPath, "-a", self.apkPath, "-p", androidPath]
 			command = ["java", "-Xmx16G", "-jar", jarPath, "-a", self.apkPath, "-p", androidPath]

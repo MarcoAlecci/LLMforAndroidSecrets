@@ -160,12 +160,6 @@ class Analyzer:
 		classificationResults = []
 
 		# Print Stats
-		print("--- 🔸 Secrets With Context      : {}".format(len(self.resultsCodeStringsWithContext)))
-		print("--- 🔸 Secrets Without Context   : {}".format(len(self.resultsCodeStrings)))
-
-		# With context
-		# stringsToAnalyze = self.resultsCodeStringsWithContext
-		# Without context
 		stringsToAnalyze = self.resultsCodeStrings
 
 		# Iterate over all secrets found in XML

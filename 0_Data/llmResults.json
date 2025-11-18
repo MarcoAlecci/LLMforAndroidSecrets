@@ -3,18 +3,18 @@
     "appId": "9ED3FC2C82733D1C6DBD59F8D9376092CF3447B207B4E6D678DA03A396D9B9D8",
     "pkgName": "com.loc8.spm",
     "analysis": {
-      "overallStatus": "PARTIAL_SUCCESS",
-      "overallElapsedTime": 32.1,
+      "overallStatus": "SUCCESS",
+      "overallElapsedTime": 30.61,
       "appProcessing": {
         "status": "SUCCESS",
         "errorDetails": null,
-        "elapsedTime": 16.14,
+        "elapsedTime": 15.41,
         "results": null
       },
       "xmlStrings": {
         "status": "SUCCESS",
         "errorDetails": null,
-        "elapsedTime": 4.55,
+        "elapsedTime": 4.63,
         "results": {
           "containsSecret": true,
           "secrets": [
@@ -29,7 +29,7 @@
       "codeStrings": {
         "status": "SUCCESS",
         "errorDetails": null,
-        "elapsedTime": 0.74,
+        "elapsedTime": 0.8,
         "results": {
           "containsSecret": false,
           "secrets": []
@@ -38,7 +38,7 @@
       "xmlStringsClassification": {
         "status": "SUCCESS",
         "errorDetails": null,
-        "elapsedTime": 10.67,
+        "elapsedTime": 9.77,
         "results": [
           {
             "value": "AIzaSyDForKM_xnHIfZofezKRjCWlBwRBE6CDFo",
@@ -54,19 +54,19 @@
           },
           {
             "value": "app-spm-global.appspot.com",
-            "type": "GOOGLE_CLOUD_STORAGE_BUCKET"
+            "type": "CLOUD_STORAGE_BUCKET"
           },
           {
             "value": "842862929327",
-            "type": "GOOGLE_APP_ID"
+            "type": "GCM_SENDER_ID"
           }
         ]
       },
       "codeStringsClassification": {
-        "status": "ERROR",
-        "errorDetails": "'Analyzer' object has no attribute 'resultsCodeStringsWithContext'",
-        "elapsedTime": -1,
-        "results": null
+        "status": "SUCCESS",
+        "errorDetails": null,
+        "elapsedTime": 0.0,
+        "results": []
       }
     }
   }
